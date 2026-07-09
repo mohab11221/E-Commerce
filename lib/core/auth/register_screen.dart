@@ -20,6 +20,8 @@ class _RegisterScreenState extends State<RegisterScreen> {
   late TextEditingController username;
   late TextEditingController password;
   late TextEditingController confirmPassword;
+  bool _isObscurePassword = true;
+  bool _isObscureConfirm = true;
 
   @override
   void initState() {
@@ -89,10 +91,18 @@ class _RegisterScreenState extends State<RegisterScreen> {
                 CustomTextField(
                   hintText: "Enter Your Password",
                   controller: password,
-                  suffixIcon: Icon(
-                    Icons.remove_red_eye,
-                    color: AppColors.greyColor,
-                    size: 20.sp,
+                  isPassword: _isObscurePassword,
+                  suffixIcon: IconButton(
+                    icon: Icon(
+                      _isObscurePassword ? Icons.visibility_off : Icons.visibility,
+                      color: AppColors.greyColor,
+                      size: 20.sp,
+                    ),
+                    onPressed: () {
+                      setState(() {
+                        _isObscurePassword = !_isObscurePassword;
+                      });
+                    },
                   ),
                   validator: (value) {
                     if (value!.isEmpty) {
@@ -108,19 +118,27 @@ class _RegisterScreenState extends State<RegisterScreen> {
                 Text("Confirm Password", style: AppStyles.black16w500Style),
                 const HeightSpace(8),
                 CustomTextField(
-                  hintText: "Enter Your Password",
-                  controller: password,
-                  suffixIcon: Icon(
-                    Icons.remove_red_eye,
-                    color: AppColors.greyColor,
-                    size: 20.sp,
+                  hintText: "Confirm Your Password",
+                  controller: confirmPassword,
+                  isPassword: _isObscureConfirm,
+                  suffixIcon: IconButton(
+                    icon: Icon(
+                      _isObscureConfirm ? Icons.visibility_off : Icons.visibility,
+                      color: AppColors.greyColor,
+                      size: 20.sp,
+                    ),
+                    onPressed: () {
+                      setState(() {
+                        _isObscureConfirm = !_isObscureConfirm;
+                      });
+                    },
                   ),
                   validator: (value) {
                     if (value!.isEmpty) {
-                      return "Enter Your Password";
+                      return "Confirm Your Password";
                     }
-                    if (value.length < 8) {
-                      return "Password must be at least 8 characters";
+                    if (value != password.text) {
+                      return "Passwords do not match";
                     }
                     return null;
                   },

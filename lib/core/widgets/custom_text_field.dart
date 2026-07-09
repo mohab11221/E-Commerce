@@ -1,6 +1,7 @@
 import 'package:ecommerce_app/core/styling/app_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 class CustomTextField extends StatelessWidget {
   final String? hintText;
@@ -30,13 +31,17 @@ class CustomTextField extends StatelessWidget {
             autofocus: false,
             obscureText: isPassword ?? false,
             cursorColor: AppColors.primaryColor,
+            style: GoogleFonts.urbanist(
+                fontSize: 15.sp,
+                color: AppColors.blackColor,
+                fontWeight: FontWeight.w500),
             onFieldSubmitted: onFieldSubmitted,
             textInputAction: onFieldSubmitted != null
                 ? TextInputAction.search
                 : TextInputAction.done,
             decoration: InputDecoration(
               hintText: hintText ?? "",
-              hintStyle: TextStyle(
+              hintStyle: GoogleFonts.urbanist(
                   fontSize: 15.sp,
                   color: const Color(0xff8391A1),
                   fontWeight: FontWeight.w500),

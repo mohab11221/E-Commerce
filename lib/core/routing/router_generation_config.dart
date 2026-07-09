@@ -9,6 +9,10 @@ import 'package:ecommerce_app/features/home_screen/cubit/home_cubit.dart';
 import 'package:ecommerce_app/features/main_screen/main_screen.dart';
 import 'package:ecommerce_app/features/product_screen/cubit/product_cubit.dart';
 import 'package:ecommerce_app/features/product_screen/product_screen.dart';
+import 'package:ecommerce_app/features/my_details/my_details_screen.dart';
+import 'package:ecommerce_app/features/my_orders/my_orders_screen.dart';
+import 'package:ecommerce_app/features/faq/faq_screen.dart';
+import 'package:ecommerce_app/features/help_center/help_center_screen.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 
@@ -68,6 +72,26 @@ class RouterGenerationConfig {
         name: AppRoutes.addressScreen,
         path: AppRoutes.addressScreen,
         builder: (context, state) => const AddressScreen(),
+      ),
+      GoRoute(
+        name: AppRoutes.myOrdersScreen,
+        path: AppRoutes.myOrdersScreen,
+        builder: (context, state) => const MyOrdersScreen(),
+      ),
+      GoRoute(
+        name: AppRoutes.myDetailsScreen,
+        path: AppRoutes.myDetailsScreen,
+        builder: (context, state) => const MyDetailsScreen(),
+      ),
+      GoRoute(
+        name: AppRoutes.faqScreen,
+        path: AppRoutes.faqScreen,
+        builder: (context, state) => const FaqScreen(),
+      ),
+      GoRoute(
+        name: AppRoutes.helpCenterScreen,
+        path: AppRoutes.helpCenterScreen,
+        builder: (context, state) => const HelpCenterScreen(),
       ),
     ],
   );

@@ -31,6 +31,7 @@ class _LoginScreenState extends State<LoginScreen> {
   final formKey = GlobalKey<FormState>();
   late TextEditingController username;
   late TextEditingController password;
+  bool _isObscure = true;
 
   @override
   void initState() {
@@ -112,10 +113,18 @@ class _LoginScreenState extends State<LoginScreen> {
                     CustomTextField(
                       hintText: "Enter Your Password",
                       controller: password,
-                      suffixIcon: Icon(
-                        Icons.remove_red_eye,
-                        color: AppColors.greyColor,
-                        size: 20.sp,
+                      isPassword: _isObscure,
+                      suffixIcon: IconButton(
+                        icon: Icon(
+                          _isObscure ? Icons.visibility_off : Icons.visibility,
+                          color: AppColors.greyColor,
+                          size: 20.sp,
+                        ),
+                        onPressed: () {
+                          setState(() {
+                            _isObscure = !_isObscure;
+                          });
+                        },
                       ),
                       validator: (value) {
                         if (value!.isEmpty) {

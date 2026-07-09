@@ -2,6 +2,7 @@ import 'package:ecommerce_app/core/styling/app_colors.dart';
 import 'package:ecommerce_app/core/widgets/spacing_widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 class PrimayButtonWidget extends StatelessWidget {
   final String? buttonText;
@@ -44,7 +45,7 @@ class PrimayButtonWidget extends StatelessWidget {
           icon != null ? const WidthSpace(8) : const SizedBox.shrink(),
           Text(
             buttonText ?? "",
-            style: TextStyle(
+            style: GoogleFonts.urbanist(
               color: textColor ?? Colors.white,
               fontWeight: FontWeight.bold,
               fontSize: fontSize ?? 16.sp,

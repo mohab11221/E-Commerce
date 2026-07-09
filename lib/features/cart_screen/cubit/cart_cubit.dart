@@ -87,6 +87,11 @@ class CartCubit extends Cubit<CartState> {
     }
   }
 
+  void clearCart() {
+    _cartProducts.clear();
+    emit(CartEmpty());
+  }
+
   void _emitCartState() {
     if (_cartProducts.isEmpty) {
       emit(CartEmpty());

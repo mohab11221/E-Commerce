@@ -1,6 +1,7 @@
-import 'package:ecommerce_app/core/styling/app_styles.dart';
+import 'package:ecommerce_app/core/styling/app_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 class TitlePriceWidget extends StatelessWidget {
   final String title;
@@ -15,17 +16,19 @@ class TitlePriceWidget extends StatelessWidget {
         children: [
           Text(
             title,
-            style: AppStyles.black18BoldStyle.copyWith(
-              fontWeight: FontWeight.bold,
+            style: GoogleFonts.urbanist(
+              fontWeight: FontWeight.w500,
               fontSize: 15.sp,
-              color: Colors.grey,
+              color: AppColors.greyColor,
             ),
           ),
           const Spacer(),
           Text(
             price,
-            style: AppStyles.black15BoldStyle.copyWith(
+            style: GoogleFonts.urbanist(
               fontWeight: FontWeight.bold,
+              fontSize: 15.sp,
+              color: AppColors.blackColor,
             ),
           ),
         ],
@@ -47,17 +50,19 @@ class TotalPriceWidget extends StatelessWidget {
         children: [
           Text(
             title,
-            style: AppStyles.black15BoldStyle.copyWith(
+            style: GoogleFonts.urbanist(
               fontWeight: FontWeight.bold,
+              fontSize: 17.sp,
+              color: AppColors.blackColor,
             ),
           ),
           const Spacer(),
           Text(
             price,
-            style: AppStyles.black18BoldStyle.copyWith(
+            style: GoogleFonts.urbanist(
               fontWeight: FontWeight.bold,
-              fontSize: 15.sp,
-              color: Colors.grey,
+              fontSize: 17.sp,
+              color: AppColors.primaryColor,
             ),
           ),
         ],

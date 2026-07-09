@@ -1,7 +1,8 @@
-import 'package:ecommerce_app/core/styling/app_styles.dart';
+import 'package:ecommerce_app/core/styling/app_colors.dart';
 import 'package:ecommerce_app/core/widgets/spacing_widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 class AccountItemWidget extends StatelessWidget {
   final String? title;
@@ -30,8 +31,10 @@ class AccountItemWidget extends StatelessWidget {
                 const WidthSpace(8),
                 Text(
                   title ?? "",
-                  style: AppStyles.subtitlesStyles.copyWith(
-                    color: Colors.black,
+                  style: GoogleFonts.urbanist(
+                    fontSize: 16.sp,
+                    fontWeight: FontWeight.w500,
+                    color: AppColors.blackColor,
                   ),
                 ),
               ],
