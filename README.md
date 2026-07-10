@@ -14,10 +14,11 @@ A full-featured e-commerce mobile application built with **Flutter**, powered by
 
 ## 📸 Screenshots
 
-<!-- Add your screenshots here -->
-<!-- ![Home Screen](screenshots/home.png) -->
-<!-- ![Product Details](screenshots/details.png) -->
-<!-- ![Cart](screenshots/cart.png) -->
+<img width="720" height="1600" alt="WhatsApp Image 2026-07-10 at 11 43 22 PM (1)" src="https://github.com/user-attachments/assets/989f5cb6-435b-4750-81de-7b55e22b3ac2" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-07-10 at 11 43 22 PM" src="https://github.com/user-attachments/assets/e1b6bbe8-3b95-4dbc-b5a0-42b6170081eb" />
+<img width="720" height="1600" alt="WhatsApp Image 2026-07-10 at 11 43 22 PM (2)" src="https://github.com/user-attachments/assets/28423236-c4f6-4d3b-8cc9-86c1cf683f7c" />
+
+
 
 ## 🚀 Getting Started
 
